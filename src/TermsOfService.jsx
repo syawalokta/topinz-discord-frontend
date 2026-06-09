@@ -5,7 +5,7 @@ import './Landing.css';
 import './Legal.css';
 import Footer from './Footer';
 
-const CLIENT_ID = import.meta.env.VITE_CLIENT_ID || '1508180727953359008';
+const CLIENT_ID = import.meta.env.VITE_CLIENT_ID || '1410283666306891876';
 const makeInviteUrl = (id) =>
   `https://discord.com/oauth2/authorize?client_id=${id}&permissions=8&scope=bot%20applications.commands`;
 
